@@ -14,4 +14,4 @@ where
   not exists(ifs.getElse()) and
   f.getBaseName() = "Program.cs" and
   ifs.getFile() = f
-select ifs, "This 'if' statement in Program.cs does not have an 'else' branch."
+select ifs, ifs.getLocation() as loc, "This 'if' statement in Program.cs does not have an 'else' branch."
