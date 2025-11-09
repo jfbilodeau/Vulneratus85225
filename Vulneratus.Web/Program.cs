@@ -13,6 +13,8 @@ if (!app.Environment.IsDevelopment())
     app.UseHsts();
 }
 
+var connectionString = "DefaultEndpointsProtocol=https;AccountName=jfwasstorage;AccountKey=Dp8HNBM6Ra5nqvcQ7MyQNWRyzJIPfcNinWVcjkglTHQJL0Z7IM6p5vhjIb4AYziC5+d8LWWuik/3EurSuEhGUQ==;EndpointSuffix=core.windows.net";
+
 app.UseHttpsRedirection();
 
 app.UseRouting();
